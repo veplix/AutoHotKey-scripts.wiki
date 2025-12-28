@@ -1,6 +1,6 @@
 # Keybindings
 
-### In `Binds` (without admin rights)
+### In `"Binds"` (without admin rights)
 
 | Bind | Action |
 |----------|----------|
@@ -8,7 +8,7 @@
 | `Win`+`B` | Open browser (Firefox) |
 | `Win`+ `Shift` + `T` | Open Telegram |
 
-### In `Radycal_binds` (with admin rights)
+### In `"Radycal_binds"` (with admin rights)
 
 | Bind | Action |
 |----------|----------|

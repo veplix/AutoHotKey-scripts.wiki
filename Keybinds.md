@@ -8,7 +8,7 @@
 | `Win`+`B` | Open browser (Firefox) |
 | `Win`+ `Shift` + `T` | Open Telegram |
 
-### In `Radycal_binds` (without admin rights)
+### In `Radycal_binds` (with admin rights)
 
 | Bind | Action |
 |----------|----------|
